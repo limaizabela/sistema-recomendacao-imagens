@@ -1,0 +1,6 @@
+Python 3
+TensorFlow / Keras
+EfficientNetB0 (pré-treinado no ImageNet)
+Scikit-learn
+Matplotlib
+Pillow
